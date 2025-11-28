@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personaje 1 - Mi Videojuego</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5e1;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #d62828;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+
+    .personaje-imagen {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .personaje-imagen img {
+      width: 300px;
+      border-radius: 15px;
+      border: 3px solid #f77f00;
+      image-rendering: pixelated;
+      transition: transform 0.3s;
+    }
+
+    .personaje-imagen img:hover {
+      transform: scale(1.05);
+    }
+
+    .descripcion {
+      margin-bottom: 20px;
+      padding: 15px;
+      background: #ffe066;
+      border-radius: 10px;
+    }
+
+    .habilidades {
+      margin-bottom: 30px;
+    }
+
+    .habilidad {
+      margin-bottom: 30px;
+      padding: 15px;
+      background: #f7c948;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    .habilidad h3 {
+      color: #d62828;
+      margin-top: 0;
+    }
+
+    .habilidad img {
+      width: 300px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: 2px solid #d62828;
+      transition: transform 0.3s;
+    }
+
+    .habilidad img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .btn-volver {
+      background-color: #d62828;
+      color: white;
+      font-size: 16px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-volver:hover {
+      background-color: #f77f00;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dr.RobotnikZero</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- Imagen principal -->
+    <div class="personaje-imagen">
+      <img src="DrRobotnikZero.gif" alt="Héroe 1">
+    </div>
+
+    <!-- Descripción -->
+    <div class="descripcion">
+      <p>
+       Creador de la tecnica del dropdash en Sonic 3
+      </p>
+    </div>
+
+    <!-- Habilidades con imágenes debajo -->
+    <div class="habilidades">
+      <h2>Habilidades</h2>
+
+      <div class="habilidad">
+        <h3>Neutral</h3>
+        <h3>Disparo</h3>
+        <p>Dispara una esfera de energia electrica. Genera daño moderado</p>
+        <img src="luchoimagenes/robotnikhab3.png" alt="Defensa de Hierro en acción">
+      </div>
+
+      <div class="habilidad">
+        <h3>Arriba</h3>
+        <h3>Metal Sonic</h3>
+        <p>Robotnik lanza un Metal sonic que se mueve para adelante y explota al contacto con una pared. Apretar el boton de habilidad de vuelta
+        hara que dispare un proyectil antes de tiempo y explotando en el proceso.</p>
+        <img src="Robotnikhab1.png" alt="Chispitas">
+      </div>
+
+      <div class="habilidad">
+        <h3>Abajo</h3>
+        <h3>Mina</h3>
+        <p>Deja un robot mina en el sueño el cual explota al contacto del rival. Solo se pueden poner 3 al mismo tiempo</p>
+        <img src="luchoimagenes/robotnikhab2.png" alt="Defensa de Hierro en acción">
+      </div>
+
+
+
+    </div>
+
+    <!-- Botón volver -->
+    <footer>
+      <a href="index.html" class="btn-volver">⬅ Volver al juego</a>
+    </footer>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+
+    /* Estilos generales */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5e1; /* Fondo suave */
+      color: #222;
+    }
+
+    header, section, footer {
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Logo */
+    header {
+      background-color: #d62828;
+      color: white;
+    }
+
+    header img {
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Descripción */
+    #descripcion {
+      background-color: #f7c948;
+      padding: 30px;
+      border-radius: 15px;
+      margin: 20px auto;
+      max-width: 800px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+
+    #descripcion img {
+
+      width: 70%;
+      height: 70%;
+    }
+    #descripcion:hover {
+      background-color: #ffe066;
+    }
+
+    /* Personajes */
+    #personajes {
+      margin: 40px auto;
+      max-width: 1000px;
+    }
+
+    .grid-personajes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .personaje {
+      background-color: white;
+      border: 3px solid #d62828;
+      border-radius: 15px;
+      padding: 10px;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .personaje img {
+      border-radius: 10px;
+      image-rendering: pixelated;
+      width: 50%;
+      height: 70%;
+    }
+
+    .personaje:hover {
+      transform: scale(1.05);
+      background-color: #ffe066;
+    }
+
+    /* Botón jugar */
+    footer {
+      margin-top: 40px;
+    }
+
+    .btn-jugar {
+      background-color: #d62828;
+      color: white;
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-jugar:hover {
+      background-color: #f77f00;
+      transform: scale(1.1);
+    }
+
+    .copyright {
+      background-color: #d62828;
+      width: 100px;
+      height: 30px;
+      text-align: center;
+
+    }
